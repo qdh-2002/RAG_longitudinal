@@ -1,0 +1,30 @@
+# Core LangChain
+langchain>=0.2.0
+langchain-community>=0.2.0
+langchain-classic>=0.2.0
+langchain-core>=0.2.0
+langchain-text-splitters>=0.2.0
+
+# Local LLM through Ollama
+langchain-ollama
+
+# Local embeddings through HuggingFace
+langchain-huggingface
+sentence-transformers
+
+# Vector database
+chromadb>=0.5.0
+
+# PDF loading
+pypdf
+
+# UI
+gradio
+
+# Utilities
+python-dotenv
+tiktoken
+
+# Optional data handling for patient tables
+pandas
+numpy
