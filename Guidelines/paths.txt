@@ -1,0 +1,4 @@
+/home/qiudihe/rad/RAG_project/guidelines/2010RANO.pdf
+/home/qiudihe/rad/RAG_project/guidelines/RANO-BM.pdf
+/home/qiudihe/rad/RAG_project/guidelines/RANO2.0.pdf
+/home/qiudihe/rad/RAG_project/guidelines/iRANO.pdf
